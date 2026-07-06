@@ -1,0 +1,17 @@
+LEAD-SCORING MODEL - EVALUATION METRICS
+==================================================
+
+              precision    recall  f1-score   support
+
+ No response       0.95      0.86      0.90      9137
+   Responded       0.37      0.64      0.47      1160
+
+    accuracy                           0.83     10297
+   macro avg       0.66      0.75      0.69     10297
+weighted avg       0.88      0.83      0.85     10297
+
+ROC-AUC: 0.805
+
+Confusion Matrix:
+[[7848 1289]
+ [ 412  748]]
